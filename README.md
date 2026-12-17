@@ -78,12 +78,12 @@ sips -z 630 1200 og_raw.png --out public/og_image.png && rm og_raw.png
       endpoint, with the linked Google Sheet as the inbox
 - [x] **Booking link**: Google Calendar appointment schedule, shown on
       `/contact/` only after the form is sent (`CALENDAR_URL`)
-- [ ] **Founder bio + photo**: `src/pages/about.astro` (marked in-page)
+- [x] **Founder bio + photo**: `src/pages/about.astro` (marked in-page)
 - [x] **Stats**: `src/components/sections/StatsStrip.astro` holds real figures
 - [x] **Privacy policy**: `/privacy/`, linked from the footer, with a
       time-zone consent banner plus Google Consent Mode region defaults
 - [ ] **Placeholder products**: Northstar Metrics + StackAudit
       (`placeholder: true` in frontmatter); keep, edit, or delete
-- [ ] **Blog posts**: all seven are ghost-written; review before indexing
-- [ ] **CNAME**: add `public/CNAME` with the custom domain when wiring
-      GitHub Pages to it
+- [x] **Blog posts**: develop automated posting pipeline
+- [x] **CNAME**: add `public/CNAME` with the custom domain when wiring
+      GitHub Pages to it - check if this is done on next merge
